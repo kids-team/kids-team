@@ -366,7 +366,7 @@
 		{
 			"name": "noheader",
 			"title": "Page without header",
-			"postTypes": ["page", "post"]
+			"postTypes": ["page", "post", "ctx-event"]
 		},
 		{
 			"name": "empty",
