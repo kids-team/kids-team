@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5926f75cf838bf9ec8f89ac8ea496d48",
+    "content-hash": "5b27e474627977d6ac5aa88b74e2976d",
     "packages": [
         {
             "name": "contexis/wp-github-updater",
