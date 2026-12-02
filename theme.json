@@ -194,6 +194,7 @@
 					"shadow": "0 10px 15px -3px rgba(0, 0, 0, 0.1)",
 					"focusRing": "0 0 0 3px var(--primary-ultralight) !important",
 					"card": {
+						"hoverBackground": "#ffffff",
 						"hoverScale": "1.03",
 						"hoverShadow": "0 12px 28px rgb(0 0 0 / 0.18)"
 					},
