@@ -1,6 +1,6 @@
 {
 	"name": "kids-team",
-	"version": "2.3.4",
+	"version": "2.3.5",
 	"description": "Theme for kids-team Website",
 	"prettier": "@wordpress/prettier-config",
 	"main": "build/index.js",
